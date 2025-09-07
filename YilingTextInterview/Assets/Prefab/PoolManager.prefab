@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &735017010406086067
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3639284129616490065}
+  - component: {fileID: 5103265865059501664}
+  m_Layer: 0
+  m_Name: PoolManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3639284129616490065
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 735017010406086067}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.30828, y: -0.46001, z: -0.03264}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5103265865059501664
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 735017010406086067}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 271d9f988f20136489c6a5a92ebb6e19, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  pools:
+  - tag: MeleeEnemy
+    prefab: {fileID: 2147543918957186070, guid: 7a117f704cb44f44588a272282d2e9de, type: 3}
+    size: 60
+  - tag: RangeEnemy
+    prefab: {fileID: 348773280923196073, guid: 73be56b7d3a15484682aeb43d0d16d4e, type: 3}
+    size: 60
+  - tag: Projectile
+    prefab: {fileID: 4940935349131668582, guid: c2f3e5c72c87dc548b3de6261f59d8d0, type: 3}
+    size: 30
+  - tag: Poison
+    prefab: {fileID: 3076431879889219361, guid: bb11bfc1a4d0baf428c546d548ddb5cd, type: 3}
+    size: 40

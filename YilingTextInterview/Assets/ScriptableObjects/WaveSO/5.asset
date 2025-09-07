@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b4d2d7b99bfbb941817582eb78211f5, type: 3}
+  m_Name: 5
+  m_EditorClassIdentifier: 
+  waveName: 2
+  enemies:
+  - enemyPrefab: {fileID: 2147543918957186070, guid: 7a117f704cb44f44588a272282d2e9de, type: 3}
+    count: 40
+    spawnCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0.9890692
+        outSlope: 0.9890692
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.06258891
+      - serializedVersion: 3
+        time: 1
+        value: 0.5
+        inSlope: 1.4878303
+        outSlope: 1.4878303
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.064011395
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  - enemyPrefab: {fileID: 348773280923196073, guid: 73be56b7d3a15484682aeb43d0d16d4e, type: 3}
+    count: 20
+    spawnCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: -0.0000009667128
+        value: 0.4999994
+        inSlope: -0.1976196
+        outSlope: -0.1976196
+        tangentMode: 34
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 1
+        value: 0.3023796
+        inSlope: -0.1976196
+        outSlope: -0.1976196
+        tangentMode: 34
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  timeBeforeNextWave: 15
